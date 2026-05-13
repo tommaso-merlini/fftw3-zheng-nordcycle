@@ -563,7 +563,7 @@ INLINE_ELAPSED(inline)
 #define HAVE_TICK_COUNTER
 #endif
 
-#if defined(__riscv_xlen) && !defined(HAVE_TICK_COUNTER)
+#if 0 && defined(__riscv_xlen) && !defined(HAVE_TICK_COUNTER)
 typedef uint64_t ticks;
 static inline ticks getticks(void)
 {
